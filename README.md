@@ -1,2 +1,2 @@
-# my-ai-app
-Mera Apna AI App
+app.py
+requirements.txt
